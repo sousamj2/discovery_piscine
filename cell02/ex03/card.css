@@ -1,0 +1,46 @@
+body {
+    alignment-baseline: central;
+}
+
+.my-td {
+    color: blue;
+    border: black solid 0px;
+    text-align: center;
+}
+
+.my-td img {
+    border-radius: 50%;
+    background-color: cyan;
+    width: 60%;
+}
+
+.icon {
+    font-size: 150px;
+    color: black;
+}
+
+.my-table {
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+    top: 20%;
+    alignment-baseline: middle;
+    border: solid blue 1px;
+    border-collapse: collapse;
+    width: 40%;
+    height: 100%;
+}
+
+.button {
+    /* background-color: blue; */
+    width: fit-content;
+  border: none;
+  color: White ;
+  padding: 5px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
