@@ -1,5 +1,5 @@
 const increase = () => {
-    const ballon = document.querySelector(".balloon");
+    const ballon = $(".balloon");
     let width = parseFloat(getComputedStyle(ballon).width);
     let color = getComputedStyle(ballon).backgroundColor;
 
@@ -21,7 +21,7 @@ const increase = () => {
 }
 
 const decrease = () => {
-    const ballon = document.querySelector(".balloon");
+    const ballon = $(".balloon");
     let width = parseFloat(getComputedStyle(ballon).width);
     let color = getComputedStyle(ballon).backgroundColor;
 
