@@ -5,5 +5,4 @@ const setBg = () => {
 }
 
 genNew.addEventListener("click", setBg);
-// setBg();
 
