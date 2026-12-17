@@ -1,0 +1,47 @@
+.balloon {
+    position: relative;
+    width: 200px;
+    aspect-ratio: 250 / 300;
+    background-color: red;
+    border-radius: 50% 50% 45% 45%;
+}
+
+.knot {
+    position: absolute;
+    width: 15%;
+    aspect-ratio: 1;
+    background-color: inherit;
+    bottom: -4%;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+}
+
+.string {
+    position: absolute;
+    width: 5px;
+    height: 100px;
+    background-color: black;
+    top: 106%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+@keyframes pop {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.8;
+    }
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+.pop {
+    animation: pop 0.2s ease-out forwards;
+}
