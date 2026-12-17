@@ -1,7 +1,6 @@
-x 
-const ftList = document.getElementById("ft_list");
-const newTask = document.getElementById("newTask");
-const addTask = document.getElementById("addTask");
+const ftList = $("#ft_list");
+const newTask = $("#newTask");
+const addTask = $("#addTask");
 
 let tasks = [];
 let inputVisible = false;
@@ -25,10 +24,10 @@ const loadTasks = () => {
 
 
 const addTaskToDOM = (task, atTop = false) => {
-    const item = document.createElement("div");
-    item.textContent = task;
+    const item = $("<div></div>");
+    item.text(task);
 
-    item.addEventListener("click", () => {
+    item.on("click", () => {
         if (confirm(`Remove "${task}" from the list?`)) {
             tasks = tasks.filter(t => t !== task);
             item.remove();
@@ -43,15 +42,15 @@ const addTaskToDOM = (task, atTop = false) => {
 };
 
 
-addTask.addEventListener("click", () => {
+addTask.on("click", () => {
     if (!inputVisible) {
-        newTask.hidden = false;
+        newTask.show();
         newTask.focus();
         inputVisible = true;
         return;
     }
     
-    const task = newTask.value.trim();
+    const task = newTask.val().trim();
 
     if (task === "")
         return;
@@ -60,8 +59,8 @@ addTask.addEventListener("click", () => {
     addTaskToDOM(task, true);
     saveTasks();
 
-    newTask.value = "";
-    newTask.hidden = true;
+    newTask.val("");
+    newTask.hide();
     inputVisible = false;
 });
 
@@ -70,24 +69,3 @@ loadTasks();
 tasks.forEach(task => {
     addTaskToDOM(task);
 });
-
-// addTask.addEventListener("click", () => {
-
-
-// 	const task = newTask.value.trim();
-
-// 	if (task === "")
-// 		return;
-
-// 	const item = document.createElement("div");
-// 	item.textContent = task;
-
-// 	item.addEventListener("click", () => {
-// 		if (confirm(`OK para remover "${task}" da lista?`))
-// 			item.remove();
-// 	});
-
-// 	ftList.prepend(item);
-
-// 	newTask.value = "";
-// });

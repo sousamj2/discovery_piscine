@@ -1,7 +1,7 @@
 const increase = () => {
-    const ballon = $(".balloon");
-    let width = parseFloat(getComputedStyle(ballon).width);
-    let color = getComputedStyle(ballon).backgroundColor;
+    const balloon = $(".balloon");
+    let width = parseFloat(balloon.css("width"));
+    let color = balloon.css("background-color")
 
     if (color === "rgb(255, 0, 0)")
 	color = "green";
@@ -13,17 +13,17 @@ const increase = () => {
     width += 10;
     if (width > 420)
     {
-	pop(ballon);
+	pop(balloon);
 	return ;
     }
-    ballon.style.width = width + "px";
-    ballon.style.backgroundColor = color;
+    balloon.css("width", width + "px");
+    balloon.css("background-color", color);
 }
 
 const decrease = () => {
-    const ballon = $(".balloon");
-    let width = parseFloat(getComputedStyle(ballon).width);
-    let color = getComputedStyle(ballon).backgroundColor;
+    const balloon = $(".balloon");
+    let width = parseFloat(balloon.css("width"));
+    let color = balloon.css("background-color")
 
     if (color === "rgb(255, 0, 0)")
 	color = "blue";
@@ -35,31 +35,31 @@ const decrease = () => {
     width -= 10;
     if (width < 200)
 	width = 200;
-    ballon.style.width = width + "px"
-    ballon.style.backgroundColor = color;
+    balloon.css("width", width + "px");
+    balloon.css("background-color", color);
 }
 
 let clicked = false;
 
-genNew.addEventListener("click", () => {
+$("#genNew").on("click", () => {
     increase();
     clicked = true;
 });
 
-genNew.addEventListener("mouseenter", () => {
+$("#genNew").on("mouseenter", () => {
     clicked = false;
 });
 
-genNew.addEventListener("mouseleave", () => {
+$("#genNew").on("mouseleave", () => {
     if (!clicked)
         decrease();
 });
 
-const pop = (ballon) => {
-    ballon.classList.add("pop");
+const pop = (balloon) => {
+    balloon.addClass("pop");
 
     setTimeout(() => {
-        ballon.classList.remove("pop");
-        ballon.style.width = 200 + "px";
+	balloon.removeClass("pop");
+	balloon.css("width", "200px");
     }, 200);
 }

@@ -1,15 +1,15 @@
-const leftText = document.getElementById("leftText");
-const rightText = document.getElementById("rightText");
-const tryme = document.getElementById("tryme");
-const operation = document.getElementById("operations");
+const leftText = $("#leftText");
+const rightText =$("#rightText");
+const tryme = $("#tryme");
+const operation = $("#operations");
 
-tryme.addEventListener("click", () => {
+tryme.on("click", () => {
     scheduleAlert();
-    const textlt = Number(leftText.value);
-    const textrt = Number(rightText.value);
-    const op = operation.value;
-    if (leftText.value.trim() === "" ||
-        rightText.value.trim() === "" ||
+    const textlt = Number(leftText.val());
+    const textrt = Number(rightText.val());
+    const op = operation.val();
+    if (leftText.val().trim() === "" ||
+        rightText.val().trim() === "" ||
 	! Number.isInteger(textlt) ||
 	! Number.isInteger(textrt))
     {
@@ -52,8 +52,6 @@ tryme.addEventListener("click", () => {
 	}
 	result = textlt % textrt;
     }
-    // output.textContent = result;
-    // output.textContent = result;
     console.log(`Result: ${result}`);
     alert(`Result: ${result}`);
     scheduleAlert();
