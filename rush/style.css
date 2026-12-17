@@ -1,0 +1,414 @@
+/* ESTILO GERAL */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+    background-color: #f1f5f9;
+
+    color: #333;
+
+    scroll-behavior: smooth;
+
+}
+
+
+/* BARRA DE NAVEGACAO */
+
+.navbar {
+
+    background-color: #101D35;
+
+    padding: 15px;
+
+}
+
+.navbar-brand {
+
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 20px;
+
+}
+
+.nav-link {
+
+    color: white;
+
+    margin-left: 12px;
+
+}
+
+.nav-link:hover {
+
+    color: #60a5fa;
+
+}
+
+
+/* PRIMEIRA PARTE - APRESENTACAO */
+
+.home-section {
+
+    background-color: #101D35;
+
+    color: white;
+
+    padding: 130px 20px 80px;
+
+    min-height: 550px;
+
+}
+
+
+/* TITULO CURRICULUM */
+
+.cv-title {
+
+    color: #60a5fa;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* FOTOGRAFIA */
+
+.profile {
+
+    width: 200px;
+
+    height: 200px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border: 5px solid #60a5fa;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* NOME */
+
+.home-section h1 {
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* PROFISSAO */
+
+.home-section h3 {
+
+    color: #60a5fa;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* TEXTO DE APRESENTACAO */
+
+.home-section p {
+
+    color: #cbd5e1;
+
+    line-height: 1.8;
+
+    max-width: 700px;
+
+    margin: 0 auto 15px;
+
+}
+
+
+/* SEGUNDA PARTE - EXPERIENCIA */
+
+.experience-section {
+
+    padding: 70px 20px;
+
+    background-color: #f1f5f9;
+
+}
+
+
+.experience-section h2 {
+
+    color: #101D35;
+
+    margin-bottom: 25px;
+
+    margin-top: 35px;
+
+    font-weight: bold;
+
+}
+
+
+/* CAIXAS DE EXPERIENCIA */
+
+.experience-box {
+
+    background-color: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-left: 5px solid #2563eb;
+
+    border-radius: 8px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+}
+
+
+.experience-box h4 {
+
+    color: #101D35;
+
+    font-weight: bold;
+
+}
+
+
+.experience-box h5 {
+
+    color: #2563eb;
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.experience-box p {
+
+    line-height: 1.7;
+
+    color: #555;
+
+}
+
+
+/* COMPETENCIAS TECNICAS */
+
+.skills {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.skills span {
+
+    background-color: #2563eb;
+
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+}
+
+
+/* COMPETENCIAS PESSOAIS */
+
+.experience-section ul {
+
+    background-color: white;
+
+    padding: 25px 45px;
+
+    border-radius: 8px;
+
+    line-height: 2;
+
+}
+
+
+/* TERCEIRA PARTE - CONTACTOS */
+
+.contact-section {
+
+    background-color: white;
+
+    padding: 70px 20px;
+
+}
+
+
+.contact-section h2 {
+
+    color: #101D35;
+
+    margin-bottom: 30px;
+
+    font-weight: bold;
+
+}
+
+
+.contact-section p {
+
+    margin-bottom: 15px;
+
+}
+
+
+.contact-section a {
+
+    text-decoration: none;
+
+}
+
+
+/* RODAPE */
+
+footer {
+
+    background-color: #101D35;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+
+footer p {
+
+    margin: 0;
+
+}
+
+
+/* BOTOES */
+
+.btn-primary {
+
+    background-color: #2563eb;
+
+    border-color: #2563eb;
+
+    padding: 12px 25px;
+
+}
+
+
+.btn-primary:hover {
+
+    background-color: #101D35;
+
+    border-color: #101D35;
+
+}
+
+
+/* TELEMOVEIS */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+
+        padding: 10px 5px;
+
+    }
+
+    .navbar-brand {
+
+        font-size: 14px;
+
+    }
+
+    .nav-link {
+
+        font-size: 11px;
+
+        margin-left: 5px;
+
+    }
+
+    .home-section {
+
+        padding-top: 120px;
+
+    }
+
+    .cv-title {
+
+        font-size: 23px;
+
+    }
+
+    .profile {
+
+        width: 160px;
+
+        height: 160px;
+
+    }
+
+    .home-section h1 {
+
+        font-size: 28px;
+
+    }
+
+    .home-section h3 {
+
+        font-size: 20px;
+
+    }
+
+    .experience-section {
+
+        padding: 45px 15px;
+
+    }
+
+    .skills span {
+
+        padding: 10px 16px;
+
+        font-size: 14px;
+
+    }
+
+}
