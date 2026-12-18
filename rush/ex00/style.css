@@ -2,26 +2,24 @@
 
 body {
 
-    font-family: Arial, sans-serif;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, sans-serif;
 
     margin: 0;
 
-    background-color: #f1f5f9;
+    background-color: #e8ebef;
 
-    color: #333;
+    color: #251e1e;
 
     scroll-behavior: smooth;
 
 }
 
 
-/* BARRA DE NAVEGACAO */
-
 .navbar {
 
-    background-color: #101D35;
+    background-color: #bad0ee;
 
-    padding: 15px;
+    padding: 20px;
 
 }
 
@@ -31,26 +29,25 @@ body {
 
     font-weight: bold;
 
-    font-size: 20px;
+    font-size: 10px;
 
 }
 
 .nav-link {
 
-    color: white;
-
+    color: rgb(14, 14, 16);
+    font-size:20px;
     margin-left: 12px;
 
 }
 
 .nav-link:hover {
 
-    color: #60a5fa;
+    color: #192eeb;
 
 }
 
 
-/* PRIMEIRA PARTE - APRESENTACAO */
 
 .home-section {
 
@@ -65,11 +62,9 @@ body {
 }
 
 
-/* TITULO CURRICULUM */
-
 .cv-title {
 
-    color: #60a5fa;
+    color: #79a4d8;
 
     font-size: 28px;
 
@@ -84,8 +79,6 @@ body {
 }
 
 
-/* FOTOGRAFIA */
-
 .profile {
 
     width: 200px;
@@ -98,14 +91,12 @@ body {
 
     object-position: center;
 
-    border: 5px solid #60a5fa;
+    border: 5px solid #9ca7b7;
 
     margin-bottom: 25px;
 
 }
 
-
-/* NOME */
 
 .home-section h1 {
 
@@ -118,22 +109,18 @@ body {
 }
 
 
-/* PROFISSAO */
-
 .home-section h3 {
 
-    color: #60a5fa;
+    color: #c9d4e3;
 
     margin-bottom: 25px;
 
 }
 
 
-/* TEXTO DE APRESENTACAO */
-
 .home-section p {
 
-    color: #cbd5e1;
+    color: #aab3c2;
 
     line-height: 1.8;
 
@@ -144,13 +131,11 @@ body {
 }
 
 
-/* SEGUNDA PARTE - EXPERIENCIA */
-
 .experience-section {
 
     padding: 70px 20px;
 
-    background-color: #f1f5f9;
+    background-color: #edf0f4;
 
 }
 
@@ -167,8 +152,6 @@ body {
 
 }
 
-
-/* CAIXAS DE EXPERIENCIA */
 
 .experience-box {
 
@@ -198,7 +181,7 @@ body {
 
 .experience-box h5 {
 
-    color: #2563eb;
+    color: #2e2f30;
 
     font-size: 16px;
 
@@ -216,8 +199,6 @@ body {
 }
 
 
-/* COMPETENCIAS TECNICAS */
-
 .skills {
 
     display: flex;
@@ -233,7 +214,7 @@ body {
 
 .skills span {
 
-    background-color: #2563eb;
+    background-color: #6888e7;
 
     color: white;
 
@@ -244,9 +225,6 @@ body {
     font-weight: bold;
 
 }
-
-
-/* COMPETENCIAS PESSOAIS */
 
 .experience-section ul {
 
@@ -260,9 +238,29 @@ body {
 
 }
 
+.experience-section ul {
 
-/* TERCEIRA PARTE - CONTACTOS */
+    background-color: white;
 
+    padding: 25px 45px;
+
+    border-radius: 8px;
+
+    line-height: 2;
+
+}
+
+.formation-section ul {
+
+    background-color: white;
+
+    padding: 25px 45px;
+
+    border-radius: 8px;
+
+    line-height: 2;
+
+}
 .contact-section {
 
     background-color: white;
@@ -297,8 +295,6 @@ body {
 }
 
 
-/* RODAPE */
-
 footer {
 
     background-color: #101D35;
@@ -319,8 +315,6 @@ footer p {
 }
 
 
-/* BOTOES */
-
 .btn-primary {
 
     background-color: #2563eb;
@@ -340,8 +334,6 @@ footer p {
 
 }
 
-
-/* TELEMOVEIS */
 
 @media screen and (max-width: 600px) {
 
@@ -402,6 +394,14 @@ footer p {
         padding: 45px 15px;
 
     }
+    .experience-section {
+
+        padding: 45px 15px;
+    }
+    .formation-section {
+
+        padding: 45px 15px;
+    }
 
     .skills span {
 
@@ -411,4 +411,27 @@ footer p {
 
     }
 
+}
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-page {
+    flex: 1;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background-color: #212529;
+    color: white;
+    margin-top: auto;
 }
